@@ -1,0 +1,16 @@
+{
+  "name": "qa-automation-samples",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright, Pytest and API test samples against saucedemo.com. CI on GitHub Actions.",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}
